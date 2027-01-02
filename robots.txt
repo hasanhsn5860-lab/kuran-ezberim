@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuran-ezberim.netlify.app/sitemap.xml

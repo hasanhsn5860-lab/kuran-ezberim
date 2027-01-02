@@ -1,0 +1,29 @@
+body { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' fill='%23fff5df'%3E%3Ccircle cx='20' cy='30' r='1.5'/%3E%3Ccircle cx='90' cy='80' r='1'/%3E%3Ccircle cx='170' cy='20' r='1.8'/%3E%3Ccircle cx='210' cy='140' r='1'/%3E%3Ccircle cx='60' cy='190' r='1.4'/%3E%3Ccircle cx='140' cy='215' r='1'/%3E%3C/svg%3E"),
+  linear-gradient(#050b24, #0d2440 60%, #123c30); background-color: #123c30; }
+html { background: #123c30; }
+body::after { content: ""; display: block; height: 130px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 130' fill='%23020a08'%3E%3Cpath d='M0 130V110H90V30l5-20 5 20v80h30V85q10-45 70-55 60 10 70 55v25h30V30l5-20 5 20v80h90v20z'/%3E%3C/svg%3E") center bottom / contain no-repeat; }
+header { background: transparent; }
+header h1::before { content: "☪ "; }
+.kartlar { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 800px) { .kartlar { grid-template-columns: repeat(2, 1fr); } }
+#geri { display: none; }
+body.bolum #geri { display: inline-block; }
+body.bolum main > :not(#geri):not(#icerik):not(#sureDurum), body.bolum #dayanisma { display: none; }
+#geri, #icerik button, #gunun button { padding: 12px 18px; margin: 6px; border: 1px solid #d4af63; border-radius: 12px; background: #174630; color: #fff5df; font: inherit; cursor: pointer; }
+#gunun [lang=ar], .ayet [lang=ar] { font-size: 30px; line-height: 2; }
+#yk { position: sticky; top: 0; background: #0b2b1c; padding: 8px; }
+.ayet { padding: 10px; border-bottom: 1px solid #d4af6355; border-radius: 12px; }
+.ayet.okunan { background: #6b5620; outline: 3px solid #e8bf70; }
+#icerik details { text-align: left; margin: 10px 0; font-size: 19px; line-height: 1.7; }
+#zt { font-size: 20px; }
+#icerik #zb { width: 210px; height: 210px; border-radius: 50%; font-size: 64px; }
+#icerik .sik { display: block; width: 100%; }
+#icerik .dogru { background: #1f8a4c; }
+#ezanAyari { margin-top: 20px; }
+#ezanAyari button { padding: 12px 18px; margin: 4px; border: 1px solid #d4af63; border-radius: 12px; background: #174630; color: #fff5df; font: inherit; cursor: pointer; }
+#ezanAyari button[hidden] { display: none; }
+.ha { font-size: var(--ar); line-height: 2; }
+.ha span.gizli { color: transparent; background: #d4af63; border-radius: 8px; cursor: pointer; }
+#icerik p[dir=rtl], #icerik [lang=ar] { font-size: var(--ar) !important; }
+#icerik .sure { display: block; width: 100%; text-align: left; }
+#icerik progress { width: 100%; height: 18px; }
