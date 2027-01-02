@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: #fff5df;
+    background: radial-gradient(
+        ellipse at top,
+        #164b35,
+        #071e15 65%,
+        #030e09
+    );
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #d4af63;
+    background: #06180f;
+}
+
+h1 {
+    color: #e8bf70;
+    font-size: 42px;
+    margin: 0;
+}
+
+header p {
+    color: #d4af63;
+    font-style: italic;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.besmele {
+    font-size: clamp(32px, 6vw, 60px);
+    color: #e8bf70;
+    padding: 20px;
+    text-shadow: 0 0 20px #b88c3d55;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+select {
+    width: 100%;
+    max-width: 500px;
+    padding: 16px;
+    border: 1px solid #d4af63;
+    border-radius: 12px;
+    background: #092719;
+    color: #fff5df;
+    font-size: 18px;
+}
+
+.kartlar {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.kartlar button {
+    min-height: 150px;
+    padding: 20px;
+    border: 2px solid #d4af63;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #174630, #071b12);
+    color: #e8bf70;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.kartlar button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #d4af6344;
+}
+
+#icerik {
+    margin-top: 25px;
+    padding: 25px;
+    border: 1px solid #d4af63;
+    border-radius: 15px;
+    background: #0b2b1c;
+}
+
+@media (max-width: 800px) {
+    .kartlar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .kartlar {
+        grid-template-columns: 1fr;
+    }
+}
+
+#icerik select {
+    width: auto;
+    padding: 8px;
+}
+
+#icerik button {
+    margin: 6px;
+    padding: 12px 18px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #174630;
+    color: #fff5df;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#icerik button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+#icerik [dir="rtl"] {
+    line-height: 2;
+}
+
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 12px auto;
+}
+
+#ara {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #092719;
+    color: #fff5df;
+    font-size: 17px;
+}
+
+#liste {
+    text-align: left;
+}
+
+details {
+    margin: 12px 0;
+    padding: 12px;
+    border-bottom: 1px solid #d4af63;
+}
+
+summary {
+    cursor: pointer;
+}
+
+.sayac {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #d4af63;
+    border-radius: 15px;
+    background: #0b2b1c;
+}
+
+.sayac select {
+    width: auto;
+    padding: 8px;
+}
+
+#ezanSayac, #ramazanSayac {
+    font-size: 20px;
+    color: #e8bf70;
+}
+
+#geribildirim textarea {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #092719;
+    color: #fff5df;
+    font: inherit;
+}
+
+#geribildirim button {
+    padding: 12px 24px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #174630;
+    color: #fff5df;
+    font: inherit;
+    cursor: pointer;
+}
+
+#ilahiButon {
+    padding: 10px 20px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #174630;
+    color: #fff5df;
+    font: inherit;
+    cursor: pointer;
+}
+
+.sosyal a {
+    display: inline-block;
+    margin: 6px;
+    padding: 12px 20px;
+    border: 1px solid #d4af63;
+    border-radius: 10px;
+    background: #174630;
+    color: #fff5df;
+    text-decoration: none;
+}

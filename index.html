@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuran Ezberim - Sure Ezberle, Dinle ve Test Et</title>
+    <meta name="description" content="Kuran Ezberim (Kur'an Ezberim): kısa sureleri Arapça metni ve okunuşuyla ezberle, hafızdan dinle, kendini test et.">
+    <link rel="canonical" href="https://kuran-ezberim.netlify.app/">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ek.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6903562955934177"
+         crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1>Kur'an Ezberim</h1>
+        <p>Oku • Ezberle • Geliştir</p>
+    </header>
+
+    <section id="dayanisma" style="text-align:center; padding:16px">
+        <div style="display:flex; justify-content:center; gap:18px; flex-wrap:wrap">
+            <svg role="img" aria-label="Filistin bayrağı" viewBox="0 0 6 3" width="120" height="60">
+                <path fill="#000" d="M0 0h6v1H0z"/><path fill="#fff" d="M0 1h6v1H0z"/>
+                <path fill="#007a3d" d="M0 2h6v1H0z"/><path fill="#ce1126" d="M0 0l2 1.5L0 3z"/>
+            </svg>
+            <svg role="img" aria-label="Doğu Türkistan bayrağı" viewBox="0 0 90 60" width="90" height="60">
+                <path fill="#0a9bd8" d="M0 0h90v60H0z"/>
+                <circle cx="36" cy="30" r="15" fill="#fff"/><circle cx="40.5" cy="30" r="12" fill="#0a9bd8"/>
+                <path fill="#fff" d="M43 30l6.1-2v-6.4l3.8 5.2 6.1-2-3.8 5.2 3.8 5.2-6.1-2-3.8 5.2V32z"/>
+            </svg>
+        </div>
+        <p>Dualarımız Filistin ve Doğu Türkistan ile 🤲</p>
+    </section>
+
+    <main>
+        <div id="ilahiAlani">
+            <button type="button" id="ilahiButon">🎵 İlahiyi aç</button>
+            <p id="ilahiDurum" role="status"></p>
+        </div>
+
+        <div class="besmele" lang="ar" dir="rtl">
+            بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+        </div>
+
+        <section class="sayac">
+            <label>Şehir:
+                <select id="sehir">
+                    <option>İstanbul</option><option>Ankara</option><option>İzmir</option>
+                    <option>Bursa</option><option>Antalya</option><option>Konya</option>
+                    <option>Adana</option><option>Gaziantep</option><option>Kayseri</option>
+                    <option>Samsun</option><option>Trabzon</option><option>Erzurum</option>
+                    <option>Diyarbakır</option><option>Şanlıurfa</option>
+                </select>
+            </label>
+            <p id="ezanSayac">Namaz vakitleri yükleniyor...</p>
+            <p id="ramazanSayac"></p>
+            <p><small>Vakitler AlAdhan servisinden (Diyanet hesaplama yöntemi) alınır.
+                Birkaç dakika fark olabilir; iftar ve imsak için Diyanet takvimini esas al.</small></p>
+        </section>
+
+        <h2>Bir sure seç</h2>
+
+        <select id="sure">
+            <option value="fatiha">Fatiha Suresi</option>
+            <option value="ihlas">İhlas Suresi</option>
+            <option value="felak">Felak Suresi</option>
+            <option value="nas">Nas Suresi</option>
+        </select>
+
+        <section class="kartlar">
+            <button onclick="ac('ezber')">📖 Ezberle</button>
+            <button onclick="ac('sesli')">🎙️ Sesli Oku</button>
+            <button onclick="ac('test')">✓ Ezberimi Test Et</button>
+            <button onclick="ac('soru')">💬 Din ve İman</button>
+            <button onclick="ac('oyun')">🎮 Kelime Oyunu</button>
+        </section>
+
+        <p id="sureDurum" role="status"></p>
+        <section id="icerik" hidden></section>
+
+        <details class="sayac" id="tanitim">
+            <summary>Tanıtım videosu</summary>
+            <video src="uygulama-tanitim.mp4" controls playsinline preload="metadata"
+                   style="width:100%; max-height:70vh; margin-top:10px"></video>
+        </details>
+
+        <form name="geribildirim" id="geribildirim" class="sayac" method="POST" data-netlify="true" netlify-honeypot="bos-birak">
+            <p hidden><label>Boş bırak: <input name="bos-birak"></label></p>
+            <input type="hidden" name="form-name" value="geribildirim">
+            <h2>Geri bildirim</h2>
+            <label for="mesaj">Neyi beğendin, ne eksik?</label>
+            <textarea id="mesaj" name="mesaj" rows="4" maxlength="1000" required></textarea>
+            <p><small>Adını, telefonunu veya başka kişisel bilgini yazma.</small></p>
+            <button type="submit">Gönder</button>
+            <p id="gbDurum" role="status"></p>
+        </form>
+
+        <nav class="sosyal" aria-label="Sosyal medya">
+            <p>Bizi takip et</p>
+            <a href="https://instagram.com/kuranezberim" target="_blank" rel="noopener">📷 Instagram</a>
+            <a href="https://youtube.com/@kuranezberim" target="_blank" rel="noopener">▶️ YouTube</a>
+        </nav>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="push-client.js"></script>
+    <script src="ek.js"></script>
+    <script src="harita.js"></script>
+<p style="text-align:center"><a href="gizlilik.html" style="color:#e8bf70">Gizlilik Politikası</a></p>
+<p style="text-align:center"><a href="fatiha-suresi.html" style="color:#e8bf70">Fatiha Suresi</a> · <a href="ihlas-suresi.html" style="color:#e8bf70">İhlas Suresi</a> · <a href="felak-suresi.html" style="color:#e8bf70">Felak Suresi</a> · <a href="nas-suresi.html" style="color:#e8bf70">Nas Suresi</a></p>
+</body>
+</html>
